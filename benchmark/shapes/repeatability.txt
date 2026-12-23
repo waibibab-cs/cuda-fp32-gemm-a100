@@ -1,0 +1,8 @@
+# M N K. Sample the small, transitional and large regimes five times.
+64 64 64
+256 256 256
+512 512 512
+1280 1280 1280
+2048 2048 2048
+4096 4096 4096
+8192 8192 8192

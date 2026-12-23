@@ -1,0 +1,4 @@
+# Offline analysis and plotting only.
+numpy>=1.21
+pandas>=1.4
+matplotlib>=3.3.4
