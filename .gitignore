@@ -1,0 +1,23 @@
+# Build products, editor settings and Python environments
+/build/
+/build-*/
+compile_commands.json
+.cache/
+.vscode/
+.idea/
+.venv/
+__pycache__/
+*.py[cod]
+
+# Local runs. The compact NCU table and results/summary are public inputs.
+*.log
+*.ncu-rep*
+*.nsys-rep
+/results/ncu/
+/results/correctness/
+/results/raw/*.csv
+!/results/raw/v008_0_ncu.csv
+
+# Local collaboration instructions
+/AGENTS.md
+/skills/
