@@ -1,6 +1,6 @@
 # CUDA FP32 GEMM · 从朴素乘法到 Ampere 异步复制
 
-![CUDA](https://img.shields.io/badge/CUDA-13.5-507521) ![GPU](https://img.shields.io/badge/A100-SM80-007D74) ![C++](https://img.shields.io/badge/C%2B%2B-17-37598C) ![CMake](https://img.shields.io/badge/CMake-3.24%2B-475C70) [![License](https://img.shields.io/badge/License-MIT-475C70)](LICENSE)
+![CUDA](https://img.shields.io/badge/CUDA-13.5-507521) ![GPU](https://img.shields.io/badge/A100-SM80-007D74) ![C++](https://img.shields.io/badge/C%2B%2B-17-37598C) ![CMake](https://img.shields.io/badge/CMake-3.24%2B-475C70) [![License](https://img.shields.io/badge/License-MIT-475C70)](LICENSE) [![Blog](https://img.shields.io/badge/Blog-%E4%BC%98%E5%8C%96%E5%AE%9E%E6%88%98%E5%85%A8%E8%AE%B0%E5%BD%95-007D74)](https://waibibab-cs.github.io/post/CUDA_FP32_GEMM_A100_-you-hua-shi-zhan.html)
 
 本项目用 CUDA C++ 实现行主序 FP32 矩阵乘法 `C = αAB + βC`，逐版记录代码、分块参数和性能变化。自研内核使用 CUDA Core，参照实现调用 [cuBLAS SGEMM](reference/cublas_gemm.cu)。
 
@@ -8,7 +8,7 @@
 
 ![40 组方阵上 8 个版本的吞吐和相对 cuBLAS 性能，竖线标出 v007.F 的分发阈值](results/figures/01_evolution_tflops_curves.png)
 
-[评测数据与统计方法](results/README.md) · [实验规范](docs/EXPERIMENT_GUIDELINES.md) · [v007.F 内核](kernels/v007_ampere_async/kernel.cu) · [NCU 分析](docs/v008_ncu_tuning/performance-summary.md)
+[优化实战博客](https://waibibab-cs.github.io/post/CUDA_FP32_GEMM_A100_-you-hua-shi-zhan.html) · [评测数据与统计方法](results/README.md) · [实验规范](docs/EXPERIMENT_GUIDELINES.md) · [v007.F 内核](kernels/v007_ampere_async/kernel.cu) · [NCU 分析](docs/v008_ncu_tuning/performance-summary.md)
 
 ## 快速复现
 
